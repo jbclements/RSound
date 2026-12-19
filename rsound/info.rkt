@@ -18,5 +18,4 @@
                    "wxme-lib"
                    "snip-lib"))
 (define build-deps (list "scribble-lib"
-                         "racket-doc"
-                         "wxme-lib"))
+                         "racket-doc"))
